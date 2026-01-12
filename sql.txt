@@ -1,0 +1,7 @@
+Create table client (
+    login VARCHAR(20) PRIMARY KEY,
+    Nom VARCHAR(20) NOT NULL,
+    Prenom VARCHAR(20) NOT NULL,
+    tel varchar(10) UNIQUE,
+    email VARCHAR2(100) UNIQUE
+    );
